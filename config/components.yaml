@@ -274,7 +274,7 @@ components:
 
     table:
         label: Tableau
-        description: 'Tableau DSFR : titre (lu par les lecteurs d''écran), lignes et colonnes rédigées dans l''éditeur, bordures, taille et couleur.'
+        description: 'Tableau DSFR : titre (lu par les lecteurs d''écran), lignes et colonnes rédigées dans l''éditeur, bordures et taille.'
         icon: fr-icon-table-line
         category: Mise en page
         fields:
@@ -283,7 +283,6 @@ components:
             size: {type: choice, label: Taille, options: '@sizes'}
             bordered: {type: choice, label: Bordures, options: {'no': Lignes seulement, 'yes': Toutes les cellules}}
             layout: {type: choice, label: Largeur des colonnes, options: {auto: Selon le contenu, fixed: Égales}}
-            color: {type: choice, label: Couleur, options: '@accent_colors'}
         slots:
             body: {label: Tableau, tables: true}
 

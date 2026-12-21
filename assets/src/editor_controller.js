@@ -886,12 +886,25 @@ export default class EditorController extends Controller {
             const label = document.createElement('span');
             label.className = 'cmp__field';
             label.textContent = `${field.label} : `;
-            item.append(label, text.length > 140 ? `${text.slice(0, 140)}…` : text);
+            item.append(label);
+            const swatch = this.colorSwatch(field, value);
+            if (swatch) item.append(swatch);
+            item.append(text.length > 140 ? `${text.slice(0, 140)}…` : text);
             details.append(item);
         });
 
         dom.prepend(title);
         if (details.childElementCount) dom.append(details);
+    }
+
+    // Pastille de la couleur d'accent choisie (teinte principale DSFR, --artwork-minor-* ; bleu France par défaut).
+    colorSwatch(field, value) {
+        if ('data-color' !== field.attribute || 'choice' !== field.type || !(value in (field.options ?? {})) || !/^[a-z-]+$/.test(value)) return null;
+        const swatch = document.createElement('span');
+        swatch.className = 'cmp__swatch';
+        swatch.setAttribute('aria-hidden', 'true');
+        swatch.style.background = `var(--artwork-minor-${'default' === value ? 'blue-france' : value})`;
+        return swatch;
     }
 }
 

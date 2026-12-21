@@ -231,7 +231,7 @@ final class RenderingTest extends FunctionalTestCase
         self::assertSame('fr-tag fr-tag--icon-left fr-icon-warning-line', $page->filter('.fr-tags-group p.fr-tag')->attr('class'), 'Tag sans lien : pas de couleur.');
 
         $table = $page->filter('.fr-table');
-        self::assertSame('fr-table fr-table--sm fr-table--bordered fr-table--blue-ecume fr-table--caption-bottom fr-mb-6v', $table->attr('class'));
+        self::assertSame('fr-table fr-table--sm fr-table--bordered fr-table--caption-bottom fr-mb-6v', $table->attr('class'), 'Couleur d\'un ancien contenu ignorée (sans effet sur le tableau DSFR).');
         self::assertSame('Délais <moyens>', $table->filter('.fr-table__content table > caption')->text(), 'Titre du tableau échappé.');
         self::assertSame('2', $table->filter('td')->attr('colspan'));
 

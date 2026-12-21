@@ -1,5 +1,13 @@
 # Changements
 
+## 1.2.2 — 2026-12-21
+
+- **Tableau** : réglage « Couleur » retiré. Le DSFR n'applique pas de couleur d'accent au tableau (ses classes
+  `fr-table--<couleur>` ne visent que l'ancien balisage, sans `fr-table__wrapper`) : la couleur choisie restait sans effet.
+  Les contenus enregistrés avec une couleur restent valides ; elle est ignorée.
+- Aperçu dans l'éditeur : la couleur d'accent choisie (mise en avant, mise en exergue, citation, tag) est montrée par une
+  pastille devant son nom.
+
 ## 1.2.1 — 2026-11-09
 
 - Auteur indiqué dans `composer.json`, la licence et le README ; données d'exemple des tests neutres. Aucun
