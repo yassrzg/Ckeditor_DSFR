@@ -1,5 +1,10 @@
 # Changements
 
+## 1.2.3 — 2026-12-22
+
+- Republication de la 1.2.2 sous un nouveau numéro, à la suite d'une correction de l'historique git. Code identique à
+  la 1.2.2 ; la 1.2.2 est retirée.
+
 ## 1.2.2 — 2026-12-21
 
 - **Tableau** : réglage « Couleur » retiré. Le DSFR n'applique pas de couleur d'accent au tableau (ses classes
